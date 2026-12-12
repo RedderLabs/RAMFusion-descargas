@@ -27,10 +27,9 @@ bien o falla. Es voluntario.
 
 1. En la app, ve a **Ajustes → Crear informe de diagnóstico**. Mide tu equipo durante 2 minutos.
 2. Revisa el informe completo en pantalla y pulsa **Guardar…**.
-3. Envíalo de una de estas dos formas:
-   - Con cuenta de GitHub: [abre un informe](https://github.com/RedderLabs/RAMFusion-descargas/issues/new?template=informe.yml)
-     y adjunta el archivo. **Lo que publiques ahí es público.**
-   - Sin cuenta, o si prefieres que no sea público: por correo. **La dirección se publicará aquí en breve**; mientras tanto, usa el formulario.
+3. Pulsa **Cómo enviarlo** (o abre [el formulario de informes](https://github.com/RedderLabs/RAMFusion-descargas/issues/new?template=informe.yml))
+   y adjunta el archivo. Necesitas una cuenta de GitHub, que es gratuita: si no la tienes,
+   [créala aquí](https://github.com/signup). **Lo que envíes en el formulario es público.**
 
 ### Qué contiene el informe
 

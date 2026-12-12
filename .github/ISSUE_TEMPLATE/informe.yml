@@ -7,8 +7,7 @@ body:
     attributes:
       value: |
         Gracias por ayudar. **Todo lo que publiques en este formulario es público.** El informe no lleva
-        tu nombre de usuario, el nombre del equipo, números de serie ni los nombres de tus unidades; si
-        prefieres no publicarlo, mira en la página principal de este repositorio cómo enviarlo por correo.
+        tu nombre de usuario, el nombre del equipo, números de serie ni los nombres de tus unidades.
   - type: input
     id: version
     attributes:
