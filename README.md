@@ -8,6 +8,9 @@ no está en este repositorio; aquí solo hay las versiones publicadas y el formu
 Una app que **solo mide**: muestra en vivo la RAM, la VRAM, los discos, la CPU, la GPU y la red de tu
 equipo. No cambia nada del sistema, no promete mejoras de rendimiento y no se conecta a internet.
 
+**No usa ningún disco como memoria.** El disco donde está instalado Windows (normalmente C:) nunca se
+usará para ello, tampoco en versiones futuras.
+
 ## Descargar e instalar
 
 1. Descarga la [última versión](https://github.com/RedderLabs/RAMFusion-descargas/releases/latest/download/RAMFusion-Monitor-setup.exe)
