@@ -10,10 +10,10 @@ equipo. No cambia nada del sistema, no promete mejoras de rendimiento y no se co
 
 ## Descargar e instalar
 
-1. Abre la [última versión](https://github.com/RedderLabs/RAMFusion-descargas/releases/latest) y
-   descarga `RAMFusion.Monitor_<versión>_x64-setup.exe`.
+1. Descarga la [última versión](https://github.com/RedderLabs/RAMFusion-descargas/releases/latest/download/RAMFusion-Monitor-setup.exe)
+   (`RAMFusion-Monitor-setup.exe`). Las anteriores están en [todas las versiones](https://github.com/RedderLabs/RAMFusion-descargas/releases).
 2. (Opcional) Comprueba que el archivo es el publicado: en PowerShell,
-   `Get-FileHash .\RAMFusion*.exe -Algorithm SHA256` debe dar la huella que aparece en las notas de la versión.
+   `Get-FileHash .\RAMFusion-Monitor-setup.exe -Algorithm SHA256` debe dar la huella que aparece en las notas de la versión.
 3. Ejecútalo. Se instala solo para tu usuario y **no pide permisos de administrador**.
 4. El instalador aún no está firmado con un certificado de editor, así que Windows SmartScreen puede
    mostrar «Windows protegió su PC». Pulsa **Más información** y después **Ejecutar de todas formas**.
